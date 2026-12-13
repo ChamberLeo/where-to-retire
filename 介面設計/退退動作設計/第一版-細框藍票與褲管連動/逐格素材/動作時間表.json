@@ -1,0 +1,96 @@
+{
+  "version": 3,
+  "grid": "row-major",
+  "canvas": [
+    216,
+    200
+  ],
+  "baselineY": 183,
+  "displaySize": [
+    108,
+    100
+  ],
+  "pixelRatio": 2,
+  "units": "atlas px, ms",
+  "alpha": "binary",
+  "actions": {
+    "A": {
+      "file": "A-悠哉眨眼.png",
+      "cells": 54,
+      "columns": 6,
+      "frameMs": 80,
+      "repeat": true
+    },
+    "B": {
+      "file": "B-看票點頭.png",
+      "cells": 20,
+      "columns": 6,
+      "frameMs": 80,
+      "repeat": false
+    },
+    "C": {
+      "file": "C-冒汗小慌張.png",
+      "cells": 21,
+      "columns": 6,
+      "frameMs": 80,
+      "repeat": false
+    },
+    "D": {
+      "file": "D-開心亮票.png",
+      "cells": 21,
+      "columns": 6,
+      "frameMs": 80,
+      "repeat": false
+    },
+    "E": {
+      "file": "E-走路循環.png",
+      "cells": 12,
+      "columns": 6,
+      "frameMs": 80,
+      "repeat": true,
+      "travelPerFrame": 6
+    },
+    "F": {
+      "file": "F-出發短版.png",
+      "cells": 33,
+      "columns": 6,
+      "frameMs": 50,
+      "repeat": false,
+      "offsetX": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        8,
+        14,
+        20,
+        26,
+        32,
+        38,
+        44,
+        50,
+        56,
+        62,
+        68,
+        74,
+        80,
+        84,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ]
+    }
+  }
+}
